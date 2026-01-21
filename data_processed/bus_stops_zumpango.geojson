@@ -1,0 +1,28 @@
+{
+"type": "FeatureCollection",
+"name": "bus_stops_zumpango",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": 3308510198, "lat": 19.7993386, "lon": -99.1012303, "name": null }, "geometry": { "type": "Point", "coordinates": [ -99.1012303, 19.7993386 ] } },
+{ "type": "Feature", "properties": { "osm_id": 4100845809, "lat": 19.8238702, "lon": -99.1225052, "name": "Parada de Autobus \"La Monera\"" }, "geometry": { "type": "Point", "coordinates": [ -99.1225052, 19.8238702 ] } },
+{ "type": "Feature", "properties": { "osm_id": 9517994716, "lat": 19.7624393, "lon": -98.993026, "name": "30 Combustibles" }, "geometry": { "type": "Point", "coordinates": [ -98.993026, 19.7624393 ] } },
+{ "type": "Feature", "properties": { "osm_id": 9518124322, "lat": 19.749264, "lon": -98.9777656, "name": "29 Glorieta Militar" }, "geometry": { "type": "Point", "coordinates": [ -98.9777656, 19.749264 ] } },
+{ "type": "Feature", "properties": { "osm_id": 9518124328, "lat": 19.7361035, "lon": -99.0268059, "name": "32 Terminal de Pasajeros" }, "geometry": { "type": "Point", "coordinates": [ -99.0268059, 19.7361035 ] } },
+{ "type": "Feature", "properties": { "osm_id": 9630172963, "lat": 19.7538666, "lon": -99.0035093, "name": "31 Hacienda" }, "geometry": { "type": "Point", "coordinates": [ -99.0035093, 19.7538666 ] } },
+{ "type": "Feature", "properties": { "osm_id": 11921264023, "lat": 19.7946835, "lon": -99.0992345, "name": "Santa María - Nextlalpan" }, "geometry": { "type": "Point", "coordinates": [ -99.0992345, 19.7946835 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616156, "lat": 19.7350083, "lon": -99.02709, "name": "Costa Line" }, "geometry": { "type": "Point", "coordinates": [ -99.02709, 19.7350083 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616157, "lat": 19.7348871, "lon": -99.0270283, "name": "Estrella Roja" }, "geometry": { "type": "Point", "coordinates": [ -99.0270283, 19.7348871 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616158, "lat": 19.7348896, "lon": -99.0269076, "name": "ADO Conecta" }, "geometry": { "type": "Point", "coordinates": [ -99.0269076, 19.7348896 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616159, "lat": 19.7347356, "lon": -99.026685, "name": "ETN" }, "geometry": { "type": "Point", "coordinates": [ -99.026685, 19.7347356 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616160, "lat": 19.7346876, "lon": -99.0265616, "name": "Omnibus de México" }, "geometry": { "type": "Point", "coordinates": [ -99.0265616, 19.7346876 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616161, "lat": 19.7349098, "lon": -99.0272965, "name": "Flecha Roja" }, "geometry": { "type": "Point", "coordinates": [ -99.0272965, 19.7349098 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616162, "lat": 19.7347608, "lon": -99.0271705, "name": "AVM" }, "geometry": { "type": "Point", "coordinates": [ -99.0271705, 19.7347608 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616163, "lat": 19.7346321, "lon": -99.0267682, "name": "Primera Plus" }, "geometry": { "type": "Point", "coordinates": [ -99.0267682, 19.7346321 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616164, "lat": 19.7345387, "lon": -99.0264704, "name": "Pegasso" }, "geometry": { "type": "Point", "coordinates": [ -99.0264704, 19.7345387 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616165, "lat": 19.7351572, "lon": -99.0269184, "name": "e - bus" }, "geometry": { "type": "Point", "coordinates": [ -99.0269184, 19.7351572 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616166, "lat": 19.7345664, "lon": -99.0266635, "name": "Pullman de Morelos" }, "geometry": { "type": "Point", "coordinates": [ -99.0266635, 19.7345664 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616167, "lat": 19.7344932, "lon": -99.0265804, "name": "ecoelite" }, "geometry": { "type": "Point", "coordinates": [ -99.0265804, 19.7344932 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086616168, "lat": 19.7348416, "lon": -99.0265214, "name": "Conexión" }, "geometry": { "type": "Point", "coordinates": [ -99.0265214, 19.7348416 ] } },
+{ "type": "Feature", "properties": { "osm_id": 12086617969, "lat": 19.7350562, "lon": -99.0267655, "name": "ASA" }, "geometry": { "type": "Point", "coordinates": [ -99.0267655, 19.7350562 ] } }
+]
+}
